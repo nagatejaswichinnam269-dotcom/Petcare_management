@@ -1,0 +1,12 @@
+{
+  "name": "petcare-mern",
+  "version": "1.0.0",
+  "description": "PetCare Management System - MERN Stack Application",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "seed": "cd server && node seed.js",
+    "clear": "cd server && node clearData.js"
+  }
+}
